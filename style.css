@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+/* Fondo degradado animado */
+body {
+  margin: 0;
+  overflow: hidden;
+  height: 100vh;
+  background: linear-gradient(-45deg, #ff9ce3, #ffd6ff, #a18cd1, #fbc2eb);
+  background-size: 400% 400%;
+  animation: gradientMove 10s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Pacifico', cursive;
+  color: #fff;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Canvas de fuegos artificiales */
+#fireworks {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+/* Contenedor principal */
+.container {
+  position: relative;
+  text-align: center;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.15);
+  border: 2px solid #ff66b2;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 0 20px #ff99cc;
+  backdrop-filter: blur(6px);
+  width: 90%;
+  max-width: 380px;
+}
+
+/* Texto principal */
+.header-text {
+  font-size: 2em;
+  color: #fff;
+  text-shadow: 0 0 25px #ff66b2;
+  animation: float 3s ease-in-out infinite;
+}
+
+.sub-header {
+  font-size: 1.6em;
+  color: #fff;
+  margin-bottom: 10px;
+  text-shadow: 0 0 15px #ff99cc;
+}
+
+/* GIF del pastel */
+.cake {
+  width: 120px;
+  height: auto;
+  margin: 10px auto;
+  border-radius: 12px;
+  box-shadow: 0 0 15px #fff;
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Recuadro tipo código */
+.code-snippet {
+  background: rgba(30, 30, 46, 0.9);
+  border-radius: 8px;
+  padding: 15px;
+  margin-top: 15px;
+  width: 100%;
+  text-align: left;
+  box-shadow: 0 0 20px #ff66b2;
+  font-size: 0.9em;
+}
+
+.code-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.dot {
+  height: 10px;
+  width: 10px;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+
+.red { background: #ff5f56; }
+.yellow { background: #ffbd2e; }
+.green { background: #27c93f; }
+
+.file-name {
+  color: #fff;
+  margin-left: 10px;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 8px;
+}
+
+.code-message {
+  font-size: 1em;
+  line-height: 1.4;
+  color: #ffe6f0;
+  overflow: hidden;
+  white-space: pre-line;
+  text-align: left;
+  animation: fadeIn 2s ease forwards;
+}
+
+/* Animaciones */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
